@@ -23,9 +23,13 @@ app.get("/api/message", (req, res) => {
     });
 });
 
-// Start server
-const PORT = process.env.PORT || 3000;
+module.exports = app;
 
-app.listen(PORT, "0.0.0.0", () => {
-    console.log(`Backend server running on port ${PORT}`);
-});
+// Start server only when executed directly
+if (require.main === module) {
+    const PORT = process.env.PORT || 3000;
+
+    app.listen(PORT, "0.0.0.0", () => {
+        console.log(`Backend server running on port ${PORT}`);
+    });
+}
