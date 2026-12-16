@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+data:
+  APP_ENV: "Kubernetes"
+  APP_MESSAGE: "Hello Sravan! React Frontend is connected to Node.js Backend!"
+  PORT: "3000"

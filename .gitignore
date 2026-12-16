@@ -1,0 +1,13 @@
+# Kubernetes secrets
+secret.yaml
+*.secret.yaml
+# Environment variables
+.env
+.env.*
+# Docker images
+*.tar
+# Dependencies and build files
+node_modules/
+dist/
+# Logs
+*.log
